@@ -2,6 +2,9 @@
 
 # pqc-ledger
 
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/1b5c009a-aec4-4a58-a4ef-ba667af7a87d" />
+
+
 Zero-dependency Python 3.10+ crypto-agile **Post-Quantum Readiness Scanner & Tamper-Evident Provenance Ledger**—built for 2026 threats and designed to stay verifiable through 2045.
 
 ## Why This Matters for 2045
